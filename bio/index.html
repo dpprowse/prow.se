@@ -97,9 +97,15 @@ li + li { margin-top: .3rem; }
 footer { border-top: 1px solid var(--rule); padding-block: 1.4rem; color: var(--muted); font-size: .84rem; }
 
 .bio-page { max-width: 68ch; padding-block: clamp(2rem, 6vw, 4rem); }
-.bio-intro { padding-bottom: 1.5rem; border-bottom: 1px solid var(--ink); }
+.bio-intro { display: grid; grid-template-columns: minmax(0, 1fr) 9rem; align-items: start; gap: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--ink); }
 .bio-intro h1 { font-size: clamp(2.5rem, 6vw, 4.25rem); }
 .bio-intro p { max-width: 56ch; margin: .85rem 0 0; }
+.bio-portrait { width: 9rem; margin: 0; }
+.bio-portrait img { display: block; width: 100%; height: auto; }
+.bio-photos { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
+.bio-photos img { display: block; height: clamp(7.5rem, 40vw, 13rem); width: auto; }
+.bio-portrait figcaption { margin-top: .4rem; font-size: .82rem; color: var(--muted); }
+.bio-portrait figcaption span { display: block; }
 .bio-section { padding-block: clamp(1.65rem, 4vw, 2.75rem); border-bottom: 1px solid var(--rule); }
 .bio-section p:last-child { margin-bottom: 0; }
 .bio-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem 1rem; margin: .75rem 0 1.25rem; }
@@ -113,6 +119,8 @@ footer { border-top: 1px solid var(--rule); padding-block: 1.4rem; color: var(--
 footer a { display: inline-block; padding-block: .15rem; }
 
 @media (max-width: 45rem) {
+  .bio-intro { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .bio-portrait { width: 7.5rem; }
   .chapter { grid-template-columns: minmax(0, 1fr); gap: .95rem; }
   .top { align-items: flex-start; flex-direction: column; }
   .top nav { gap: .1rem .8rem; }
@@ -148,6 +156,8 @@ footer a { display: inline-block; padding-block: .15rem; }
   h1, h2, h3 { break-after: avoid; }
   p, li { break-inside: avoid; orphans: 3; widows: 3; }
   .bio-page { padding: 0; max-width: none; }
+  .bio-photos { break-inside: avoid; }
+  .bio-photos img { height: 10rem; }
   .bio-actions button, .bio-actions [role="status"], .bio-resources { display: none; }
 }
 </style>
@@ -161,8 +171,18 @@ footer a { display: inline-block; padding-block: .15rem; }
 <main class="wrap" id="main" tabindex="-1">
 <div class="bio-page">
 <header class="bio-intro">
-  <h1>Professional biography</h1>
-  <p>If you’re organising an event, hosting a podcast or just need to introduce me, feel free to use whichever version below fits best.</p>
+  <div>
+    <h1>Professional biography</h1>
+    <p>If you’re organising an event, hosting a podcast or just need to introduce me, feel free to use whichever version below fits best.</p>
+  </div>
+  <figure class="bio-portrait">
+    <picture>
+  <source type="image/webp" srcset="/portrait-240.webp 240w, /portrait-480.webp 480w" sizes="(max-width: 45rem) 7.5rem, 9rem">
+  <img src="/portrait-480.jpg" srcset="/portrait-240.jpg 240w, /portrait-480.jpg 480w" sizes="(max-width: 45rem) 7.5rem, 9rem"
+       width="480" height="600" alt="Dave Prowse in front of the illuminated EA logo">
+</picture>
+    <figcaption><a href="/DaveProwse_Headshot.jpg" download>Download headshot</a> <span>(JPEG, 499 KiB)</span></figcaption>
+  </figure>
 </header>
 <section class="bio-section" aria-labelledby="short-heading">
   <h2 id="short-heading">Short biography</h2>
@@ -191,6 +211,15 @@ footer a { display: inline-block; padding-block: .15rem; }
 <p>Dave believes security should make it easier for people to do great things. He’s passionate about building security products that people want to use, creating environments in which engineers can do their best work, and approaching emerging technology with curiosity, pragmatism and a willingness to challenge assumptions.</p>
 <p>Outside work, he’s a saxophonist, lifelong video game enthusiast and someone who rarely needs much encouragement to start another technology project.</p>
 </div>
+  <div class="bio-photos"><picture>
+  <source type="image/webp" srcset="/band-240.webp 240w, /band-480.webp 480w" sizes="clamp(7.5rem, 40vw, 13rem)">
+  <img src="/band-480.jpg" srcset="/band-240.jpg 240w, /band-480.jpg 480w" sizes="clamp(7.5rem, 40vw, 13rem)"
+       width="480" height="480" alt="Dave Prowse playing flute with a saxophone across his lap" loading="lazy">
+</picture><picture>
+  <source type="image/webp" srcset="/statue-240.webp 240w, /statue-480.webp 480w" sizes="clamp(6rem, 32vw, 10.4rem)">
+  <img src="/statue-480.jpg" srcset="/statue-240.jpg 240w, /statue-480.jpg 480w" sizes="clamp(6rem, 32vw, 10.4rem)"
+       width="480" height="600" alt="Dave Prowse holding an oversized sword in front of a fantasy statue" loading="lazy">
+</picture></div>
 </section>
 <div class="bio-resources">
   <p><a href="/DaveProwse_CV.pdf" download>Download my CV</a></p>

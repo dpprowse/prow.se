@@ -97,9 +97,15 @@ li + li { margin-top: .3rem; }
 footer { border-top: 1px solid var(--rule); padding-block: 1.4rem; color: var(--muted); font-size: .84rem; }
 
 .bio-page { max-width: 68ch; padding-block: clamp(2rem, 6vw, 4rem); }
-.bio-intro { padding-bottom: 1.5rem; border-bottom: 1px solid var(--ink); }
+.bio-intro { display: grid; grid-template-columns: minmax(0, 1fr) 9rem; align-items: start; gap: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--ink); }
 .bio-intro h1 { font-size: clamp(2.5rem, 6vw, 4.25rem); }
 .bio-intro p { max-width: 56ch; margin: .85rem 0 0; }
+.bio-portrait { width: 9rem; margin: 0; }
+.bio-portrait img { display: block; width: 100%; height: auto; }
+.bio-photos { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
+.bio-photos img { display: block; height: clamp(7.5rem, 40vw, 13rem); width: auto; }
+.bio-portrait figcaption { margin-top: .4rem; font-size: .82rem; color: var(--muted); }
+.bio-portrait figcaption span { display: block; }
 .bio-section { padding-block: clamp(1.65rem, 4vw, 2.75rem); border-bottom: 1px solid var(--rule); }
 .bio-section p:last-child { margin-bottom: 0; }
 .bio-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem 1rem; margin: .75rem 0 1.25rem; }
@@ -113,6 +119,8 @@ footer { border-top: 1px solid var(--rule); padding-block: 1.4rem; color: var(--
 footer a { display: inline-block; padding-block: .15rem; }
 
 @media (max-width: 45rem) {
+  .bio-intro { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .bio-portrait { width: 7.5rem; }
   .chapter { grid-template-columns: minmax(0, 1fr); gap: .95rem; }
   .top { align-items: flex-start; flex-direction: column; }
   .top nav { gap: .1rem .8rem; }
@@ -148,6 +156,8 @@ footer a { display: inline-block; padding-block: .15rem; }
   h1, h2, h3 { break-after: avoid; }
   p, li { break-inside: avoid; orphans: 3; widows: 3; }
   .bio-page { padding: 0; max-width: none; }
+  .bio-photos { break-inside: avoid; }
+  .bio-photos img { height: 10rem; }
   .bio-actions button, .bio-actions [role="status"], .bio-resources { display: none; }
 }
 </style>
