@@ -1,6 +1,17 @@
-# Disallow all well-behaved crawlers
+# Block crawlers by default
 User-agent: *
 Disallow: /
+
+# Allow social and messaging link previews
+User-agent: LinkedInBot
+User-agent: Twitterbot
+User-agent: Slackbot
+User-agent: Slackbot-LinkExpanding
+User-agent: facebookexternalhit
+User-agent: Discordbot
+User-agent: WhatsApp
+User-agent: TelegramBot
+Allow: /
 
 # Explicitly disallow major AI training crawlers
 User-agent: GPTBot
