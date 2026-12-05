@@ -7,7 +7,7 @@
 <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
 <meta name="description" content="Dave Prowse, Director, Developer Security at Electronic Arts. Executive security leadership, product security and applied AI.">
 <title>Dave Prowse | Security executive and engineering leader</title>
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;650;700&amp;family=Spline+Sans+Mono:wght@400&amp;display=swap">
@@ -77,6 +77,22 @@ li + li { margin-top: .3rem; }
 #contact { border-bottom: 0; }
 footer { border-top: 1px solid var(--rule); padding-block: 1.4rem; color: var(--muted); font-size: .84rem; }
 
+.bio-page { max-width: 68ch; padding-block: clamp(2rem, 6vw, 4rem); }
+.bio-intro { padding-bottom: 1.5rem; border-bottom: 1px solid var(--ink); }
+.bio-intro h1 { font-size: clamp(2.5rem, 6vw, 4.25rem); }
+.bio-intro p { max-width: 56ch; margin: .85rem 0 0; }
+.bio-section { padding-block: clamp(1.65rem, 4vw, 2.75rem); border-bottom: 1px solid var(--rule); }
+.bio-section p:last-child { margin-bottom: 0; }
+.bio-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem 1rem; margin: .75rem 0 1.25rem; }
+.bio-count { color: var(--muted); font: .8rem/1.5 var(--mono); }
+.bio-actions button { min-height: 2rem; border: 1px solid var(--accent); padding: .25rem .65rem; color: var(--accent); background: transparent; font: inherit; font-size: .85rem; cursor: pointer; }
+.bio-actions button:hover { background: var(--panel); }
+.bio-actions [role="status"] { width: 100%; color: var(--muted); font-size: .85rem; }
+.bio-actions [role="status"]:empty { margin-top: -.45rem; }
+.bio-resources { padding-top: 1.5rem; }
+.bio-resources p:last-child { margin-bottom: 0; }
+footer a { display: inline-block; padding-block: .15rem; }
+
 @media (max-width: 45rem) {
   .chapter { grid-template-columns: minmax(0, 1fr); gap: .95rem; }
   .top { align-items: flex-start; flex-direction: column; }
@@ -112,6 +128,8 @@ footer { border-top: 1px solid var(--rule); padding-block: 1.4rem; color: var(--
   .chapter h2 { margin-bottom: .5rem; }
   h1, h2, h3 { break-after: avoid; }
   p, li { break-inside: avoid; orphans: 3; widows: 3; }
+  .bio-page { padding: 0; max-width: none; }
+  .bio-actions button, .bio-actions [role="status"], .bio-resources { display: none; }
 }
 </style>
 </head>
@@ -255,10 +273,11 @@ footer { border-top: 1px solid var(--rule); padding-block: 1.4rem; color: var(--
   </div>
   <div class="section-copy"><p>I’m based in the United Kingdom. You’re welcome to <span id="email-link"></span><a href="https://www.linkedin.com/in/daveprowse/">find me on LinkedIn</a>.</p>
 <p><a href="DaveProwse_CV.pdf" download>Download my CV</a></p>
+<p><a href="/bio/">Professional biography</a></p>
 </div>
 </section>
 </main>
-<footer class="wrap">Dave Prowse · United Kingdom</footer>
+<footer class="wrap">Dave Prowse · United Kingdom · <a href="/bio/">Professional biography</a></footer>
 <script>
 (() => {
   const slot = document.getElementById("email-link");
@@ -266,6 +285,7 @@ footer { border-top: 1px solid var(--rule); padding-block: 1.4rem; color: var(--
   link.href = "mailto:" + String.fromCharCode(...[104, 105, 114, 105, 110, 103, 64, 112, 114, 111, 119, 46, 115, 101]);
   link.textContent = "drop me an email";
   slot.replaceWith(link, " or ");
+
 })();
 </script>
 </body>

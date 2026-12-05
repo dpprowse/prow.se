@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="description" content="Short and extended professional biographies for Dave Prowse.">
+<title>Professional biography | Dave Prowse</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;650;700&amp;family=Spline+Sans+Mono:wght@400&amp;display=swap">
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fcfbf8;
+  --panel: #f3f0ea;
+  --ink: #22211e;
+  --muted: #56524d;
+  --rule: #d5cfc4;
+  --accent: #a63812;
+  --sans: "Libre Franklin", system-ui, sans-serif;
+  --mono: "Spline Sans Mono", ui-monospace, monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.7 var(--sans); }
+a { color: var(--accent); text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: .13em; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.wrap { width: min(100% - clamp(2.5rem, 9vw, 8rem), 66rem); margin-inline: auto; }
+.skip { position: absolute; z-index: 2; top: .5rem; left: 1rem; padding: .5rem 1rem; background: var(--paper); transform: translateY(-200%); }
+.skip:focus { transform: none; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: .75rem 2rem; padding-block: 1.1rem; border-bottom: 1px solid var(--rule); }
+.identity, .eyebrow, .section-index { font: .78rem/1.5 var(--mono); letter-spacing: .05em; color: var(--muted); }
+.identity { text-transform: uppercase; }
+.top nav { display: flex; flex-wrap: wrap; gap: .1rem 1.4rem; }
+.top nav a { display: inline-flex; min-height: 2rem; align-items: center; color: var(--ink); font-size: .86rem; text-decoration-color: var(--muted); }
+.hero { padding-block: clamp(2.8rem, 7vw, 5.5rem); border-bottom: 1px solid var(--ink); }
+.eyebrow { margin: 0 0 .9rem; }
+h1, h2, h3 { font-weight: 650; line-height: 1.15; }
+h1 { font-size: clamp(2.75rem, 7.8vw, 6rem); font-weight: 600; letter-spacing: -.055em; margin: 0 0 .25em; }
+.hero .hero-copy { max-width: 64ch; }
+.hero-copy > p:first-child { font-size: clamp(1.25rem, 3vw, 1.7rem); line-height: 1.3; letter-spacing: -.025em; margin-top: 0; }
+.hero-copy > p:nth-child(2) { max-width: 34ch; font-size: clamp(1.25rem, 2.25vw, 1.65rem); font-weight: 600; line-height: 1.35; letter-spacing: -.025em; }
+.hero-copy > p:last-child { margin: 1.5rem 0 0; font-size: .91rem; }
+.hero-copy a { display: inline-flex; min-height: 2rem; align-items: center; }
+.hero-copy a[href$=".pdf"] { margin-right: .35em; font-weight: 600; }
+.hero-copy a[href*="linkedin.com"] { margin-left: .35em; color: var(--ink); }
+.chapter { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.85fr); gap: clamp(1.5rem, 5vw, 4rem); padding-block: clamp(2rem, 5vw, 3.8rem); border-bottom: 1px solid var(--rule); scroll-margin-top: 1rem; }
+.section-index { display: block; margin-bottom: .7rem; }
+h2 { margin: 0; font-size: clamp(1.6rem, 3vw, 2.45rem); letter-spacing: -.04em; text-wrap: balance; }
+h3 { font-size: 1.12rem; margin: 1.7rem 0 .65rem; }
+.section-copy { max-width: 62ch; min-width: 0; }
+.section-copy > :first-child { margin-top: 0; }
+.section-copy > :last-child { margin-bottom: 0; }
+p { margin: 0 0 1rem; }
+ul { margin: 0 0 1rem; padding-inline-start: 1.25em; }
+li + li { margin-top: .3rem; }
+#ai-security { background: var(--panel); padding-inline: clamp(1rem, 3vw, 2.5rem); }
+#ai-security .section-index { color: var(--accent); }
+#ai-security h2 { font-size: clamp(1.9rem, 3.65vw, 3.1rem); }
+#ai-security .section-copy > p:first-child { font-size: 1.12rem; line-height: 1.55; }
+#ai-security h3 { margin: 1.45rem 0 .45rem; }
+#career .section-copy { max-width: none; font-size: .91rem; line-height: 1.5; }
+#career h3 { margin-bottom: .45rem; font-size: 1rem; }
+#career h3:not(:first-child) { margin-top: .8rem; padding-top: .75rem; border-top: 1px solid var(--rule); }
+#career ul { margin-bottom: 0; }
+#career li + li { margin-top: .16rem; }
+#career .career-employer, .career-role { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; column-gap: 1rem; }
+#career .career-employer { font-size: 1.1rem; }
+.career-roles { list-style: none; padding-inline-start: 0; }
+.career-role { padding-block: .25rem; }
+.career-dates { color: var(--muted); font: .76rem/1.45 var(--mono); }
+.career-dates:empty { display: none; }
+#contact { border-bottom: 0; }
+footer { border-top: 1px solid var(--rule); padding-block: 1.4rem; color: var(--muted); font-size: .84rem; }
+
+.bio-page { max-width: 68ch; padding-block: clamp(2rem, 6vw, 4rem); }
+.bio-intro { padding-bottom: 1.5rem; border-bottom: 1px solid var(--ink); }
+.bio-intro h1 { font-size: clamp(2.5rem, 6vw, 4.25rem); }
+.bio-intro p { max-width: 56ch; margin: .85rem 0 0; }
+.bio-section { padding-block: clamp(1.65rem, 4vw, 2.75rem); border-bottom: 1px solid var(--rule); }
+.bio-section p:last-child { margin-bottom: 0; }
+.bio-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem 1rem; margin: .75rem 0 1.25rem; }
+.bio-count { color: var(--muted); font: .8rem/1.5 var(--mono); }
+.bio-actions button { min-height: 2rem; border: 1px solid var(--accent); padding: .25rem .65rem; color: var(--accent); background: transparent; font: inherit; font-size: .85rem; cursor: pointer; }
+.bio-actions button:hover { background: var(--panel); }
+.bio-actions [role="status"] { width: 100%; color: var(--muted); font-size: .85rem; }
+.bio-actions [role="status"]:empty { margin-top: -.45rem; }
+.bio-resources { padding-top: 1.5rem; }
+.bio-resources p:last-child { margin-bottom: 0; }
+footer a { display: inline-block; padding-block: .15rem; }
+
+@media (max-width: 45rem) {
+  .chapter { grid-template-columns: minmax(0, 1fr); gap: .95rem; }
+  .top { align-items: flex-start; flex-direction: column; }
+  .top nav { gap: .1rem .8rem; }
+}
+
+@media (max-width: 54rem) {
+  #career .career-employer, .career-role { grid-template-columns: minmax(0, 1fr); row-gap: .12rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+@media print {
+  @page { size: A4; margin: 15mm; }
+  *, *::before, *::after { color: #000 !important; background: transparent !important; }
+  body { font-size: 10pt; line-height: 1.42; }
+  .wrap { width: auto; }
+  .top, .skip, .section-index, a[href$=".pdf"], .hero-copy > p:last-child { display: none; }
+  .hero { padding: 0 0 1rem; }
+  h1 { font-size: 28pt; }
+  .hero-copy > p:nth-child(2) { font-size: 13pt; }
+  h2 { font-size: 15pt; }
+  .chapter { display: block; padding: 1rem 0; }
+  #ai-security { padding-inline: 0; }
+  #ai-security h2 { font-size: 15pt; }
+  #ai-security .section-copy > p:first-child { font-size: inherit; line-height: inherit; }
+  .section-copy { max-width: none; }
+  #career .section-copy, #career h3 { font-size: inherit; }
+  #career .career-employer, .career-role { grid-template-columns: minmax(0, 1fr) auto; }
+  #career .career-employer, .career-dates { font-size: inherit; }
+  .chapter h2 { margin-bottom: .5rem; }
+  h1, h2, h3 { break-after: avoid; }
+  p, li { break-inside: avoid; orphans: 3; widows: 3; }
+  .bio-page { padding: 0; max-width: none; }
+  .bio-actions button, .bio-actions [role="status"], .bio-resources { display: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+  <span class="identity">Dave Prowse</span>
+  <nav aria-label="Page"><a href="/">Back to main website</a></nav>
+</header>
+<main class="wrap" id="main" tabindex="-1">
+<div class="bio-page">
+<header class="bio-intro">
+  <h1>Professional biography</h1>
+  <p>If you’re organising an event, hosting a podcast or just need to introduce me, feel free to use whichever version below fits best.</p>
+</header>
+<section class="bio-section" aria-labelledby="short-heading">
+  <h2 id="short-heading">Short biography</h2>
+  <div class="bio-actions">
+    <span class="bio-count">102 words</span>
+    <button type="button" data-copy-bio="short-bio" hidden>Copy short biography</button>
+    <span role="status" aria-live="polite"></span>
+  </div>
+  <div id="short-bio"><p>Dave Prowse is a security executive and engineering leader who loves building things, solving interesting problems and developing great teams.</p>
+<p>He currently leads Developer Security at Electronic Arts, where much of his work focuses on securing AI adoption and exploring how AI can fundamentally improve the way security organisations operate.</p>
+<p>Previously, Dave served as Interim CISO and Deputy CISO at Dyson, building global security functions across connected products, automotive technology and advanced manufacturing, before returning to hands-on engineering at AWS.</p>
+<p>He’s a big believer in making the secure way the easy way and building security capabilities that engineers actually want to use.</p>
+</div>
+</section><section class="bio-section" aria-labelledby="extended-heading">
+  <h2 id="extended-heading">Extended biography</h2>
+  <div class="bio-actions">
+    <span class="bio-count">251 words</span>
+    <button type="button" data-copy-bio="extended-bio" hidden>Copy extended biography</button>
+    <span role="status" aria-live="polite"></span>
+  </div>
+  <div id="extended-bio"><p>Dave Prowse is a security executive and engineering leader with 20 years of experience in technology. Throughout his career, the things he’s enjoyed most have been building new capabilities, solving difficult problems and helping people realise their potential.</p>
+<p>Dave currently leads Developer Security at Electronic Arts, having built a multidisciplinary security engineering organisation spanning developer security products, DevSecOps and applied research. He contributes to enterprise security and AI strategy and is particularly interested in how AI is changing both the risks businesses face and what security organisations are capable of achieving.</p>
+<p>His recent work includes securing agentic software development, architecting adversarial multi-agent security systems, evaluating AI security and safety, and introducing capabilities that help automate vulnerability discovery and remediation.</p>
+<p>Previously, Dave served as Interim CISO and subsequently Global Director, Product &amp; Manufacturing Security and Deputy CISO at Dyson. He built international security functions as Dyson expanded into connected products, electric vehicles and advanced manufacturing, alongside responsibility for executive reporting and major security investments.</p>
+<p>He later joined AWS’s Global Strategic Accounts practice to reconnect with hands-on engineering, helping major enterprises solve complex cloud security challenges.</p>
+<p>Dave believes security should make it easier for people to do great things. He’s passionate about building security products that people want to use, creating environments in which engineers can do their best work, and approaching emerging technology with curiosity, pragmatism and a willingness to challenge assumptions.</p>
+<p>Outside work, he’s a saxophonist, lifelong video game enthusiast and someone who rarely needs much encouragement to start another technology project.</p>
+</div>
+</section>
+<div class="bio-resources">
+  <p><a href="/DaveProwse_CV.pdf" download>Download my CV</a></p>
+  <p>Want to get in touch? You’re welcome to <span id="email-link"></span><a href="https://www.linkedin.com/in/daveprowse/">find me on LinkedIn</a>.</p>
+</div>
+</div>
+</main>
+<footer class="wrap">Dave Prowse</footer>
+<script>
+(() => {
+  const slot = document.getElementById("email-link");
+  const link = document.createElement("a");
+  link.href = "mailto:" + String.fromCharCode(...[104, 105, 114, 105, 110, 103, 64, 112, 114, 111, 119, 46, 115, 101]);
+  link.textContent = "drop me an email";
+  slot.replaceWith(link, " or ");
+
+  if (navigator.clipboard) {
+    for (const button of document.querySelectorAll("[data-copy-bio]")) {
+      button.hidden = false;
+      button.addEventListener("click", async () => {
+        const bio = document.getElementById(button.dataset.copyBio);
+        const status = button.parentElement.querySelector("[role='status']");
+        status.textContent = "";
+        try {
+          const text = Array.from(bio.children, paragraph => paragraph.innerText.trim()).join("\n\n");
+          await navigator.clipboard.writeText(text);
+          status.textContent = "Copied to clipboard.";
+        } catch {
+          status.textContent = "Couldn't copy automatically. You can select and copy the text instead.";
+        }
+      });
+    }
+  }
+})();
+</script>
+</body>
+</html>
